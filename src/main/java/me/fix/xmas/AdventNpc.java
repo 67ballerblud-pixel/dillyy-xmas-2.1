@@ -176,7 +176,7 @@ final class AdventNpc implements Listener {
 
     private void buildCalendarDisplay() {
         if (anchor == null) return;
-        Location forward = anchor.getDirection().setY(0).normalize();
+        Vector forward = anchor.getDirection().setY(0).normalize();
         if (forward.lengthSquared() < 0.01) forward = new Vector(0, 0, 1);
         Vector right = new Vector(-forward.getZ(), 0, forward.getX());
         Location center = anchor.clone().subtract(forward.clone().multiply(3.2)).add(0, 2.2, 0);
